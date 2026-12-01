@@ -2,6 +2,7 @@
 
 [![CircleCI](https://circleci.com/gh/JiriBakker/advent-of-code-kotlin/tree/master.svg?style=shield)](https://circleci.com/gh/JiriBakker/advent-of-code-kotlin/tree/master)
 
+* 2026 - [Challenges](https://adventofcode.com/2026) - [Solutions](https://github.com/JiriBakker/advent-of-code-kotlin/tree/master/advent-of-code-2026/src/main/kotlin)
 * 2025 - [Challenges](https://adventofcode.com/2025) - [Solutions](https://github.com/JiriBakker/advent-of-code-kotlin/tree/master/advent-of-code-2025/src/main/kotlin)
 * 2024 - [Challenges](https://adventofcode.com/2024) - [Solutions](https://github.com/JiriBakker/advent-of-code-kotlin/tree/master/advent-of-code-2024/src/main/kotlin)
 * 2023 - [Challenges](https://adventofcode.com/2023) - [Solutions](https://github.com/JiriBakker/advent-of-code-kotlin/tree/master/advent-of-code-2023/src/main/kotlin)

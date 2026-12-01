@@ -9,8 +9,8 @@ fun day01b(input: List<String>) =
 fun jiri(input: List<String>, sortComparator: Comparator<Int>) =
     input.map { it.toInt() }
         .groupBy { it }
-        .map { group -> group.key to group.value.size }
-        .sortedWith(compareBy(sortComparator) { it.second })
+        .map { (nr, group) -> nr to group.size }
+        .sortedWith(compareBy(sortComparator) { (_, groupSize) -> groupSize })
         .take(3)
         .productOf { (nr, _) -> nr }
 
