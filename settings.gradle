@@ -9,6 +9,7 @@
 
 rootProject.name = 'advent-of-code-kotlin'
 include 'advent-of-code-util'
+include 'advent-of-code-2026'
 include 'advent-of-code-2025'
 include 'advent-of-code-2024'
 include 'advent-of-code-2023'
