@@ -7,6 +7,7 @@ private const val waypoints = "roygbv"
 
 fun distanceBetween(pos1: Int, pos2: Int) =
     if (pos1 == pos2) {
+        // If same position, count as full roundtrip
         waypoints.length
     } else {
         ((pos2 - pos1) + waypoints.length) % waypoints.length
